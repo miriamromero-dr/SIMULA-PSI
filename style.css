@@ -10,8 +10,9 @@ h1,h2,h3,p{margin-top:0}h1,h2{font-family:Georgia,"Times New Roman",serif;letter
 @media(max-width:900px){.hero-layout{grid-template-columns:1fr;padding-block:3.7rem 2rem}.hero-visual{height:250px;max-width:410px}.visual-card-front{top:75px;height:135px}.visual-card-back{top:5px;height:95px}}
 @media(max-width:650px){.hero-layout{padding-block:3rem 1rem}.hero-visual{height:210px}.case-grid{grid-template-columns:1fr}.case-art img{height:140px}.catalog-intro{padding:3rem 0 1.7rem}.cases-section{padding:2rem 0}.section-heading{margin-bottom:1.15rem}.case-content{padding:1.1rem}.case-description{font-size:.96rem}}
 
-.case-illustration{height:170px;background-image:url("assets/casos/casos-abstractos.png");background-repeat:no-repeat;background-size:300% auto;background-position:var(--sprite-x) var(--sprite-y)}
-@media(max-width:650px){.case-illustration{height:165px}}
 
 .brand-icon{width:48px;height:48px;object-fit:contain;flex:none}
 @media(max-width:650px){.brand-icon{width:42px;height:42px}}
+
+.case-art img{display:block;width:100%;height:165px;object-fit:cover}
+@media(max-width:650px){.case-art img{height:140px}}
